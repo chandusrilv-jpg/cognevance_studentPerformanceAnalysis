@@ -43,6 +43,9 @@ cognevance_studentPerformanceAnalysis/
 ├── reports/
 │   └── project_report.md           ← full analytical report
 │
+├── docs/
+│   └── PROJECT_DOCUMENTATION.md    ← detailed project documentation
+│
 ├── requirements.txt
 ├── .gitignore
 └── README.md                    ← you are here
