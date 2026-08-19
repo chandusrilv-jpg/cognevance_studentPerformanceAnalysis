@@ -2,7 +2,7 @@
 
 > **Project:** Cognevance Student Performance Analysis  
 > **Date:** August 2026  
-> **Author:** Chandu Sri LV — Data Analytics Intern, Cognevance
+> **Author:** Marripally Chandu — Data Analytics Intern, Cognevance
 
 ---
 

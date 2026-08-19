@@ -13,7 +13,7 @@
 
 ## 👤 Author
 
-**Chandu Sri LV**
+**Marripally Chandu**
 *Data Analytics Intern — Cognevance*
 
 ---
@@ -183,4 +183,4 @@ This project is provided for educational and demonstration purposes.
 
 ---
 
-*Built with ❤️ by Chandu Sri LV — Cognevance Analytics Internship*
+*Built with ❤️ by Marripally Chandu — Cognevance Analytics Internship*
