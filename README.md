@@ -4,6 +4,18 @@
 > academic performance through statistical analysis, publication-quality
 > visualisations, and an interactive Streamlit dashboard.
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
+[![Plotly](https://img.shields.io/badge/Plotly-Interactive-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com)
+[![License](https://img.shields.io/badge/License-Educational-green?style=for-the-badge)]()
+
+---
+
+## 👤 Author
+
+**Chandu Sri LV**
+*Data Analytics Intern — Cognevance*
+
 ---
 
 ## 📁 Project Architecture
@@ -32,6 +44,7 @@ cognevance_studentPerformanceAnalysis/
 │   └── project_report.md           ← full analytical report
 │
 ├── requirements.txt
+├── .gitignore
 └── README.md                    ← you are here
 ```
 
@@ -47,7 +60,8 @@ cognevance_studentPerformanceAnalysis/
 ### Steps
 
 ```bash
-# 1. Clone / navigate to the project directory
+# 1. Clone the repository
+git clone https://github.com/chandusrilv-jpg/cognevance_studentPerformanceAnalysis.git
 cd cognevance_studentPerformanceAnalysis
 
 # 2. (Recommended) Create a virtual environment
@@ -130,9 +144,36 @@ Opens a browser-based dashboard featuring:
 | Language | Python 3.10+ |
 | Data Manipulation | pandas, NumPy |
 | Statistics | SciPy |
+| Machine Learning | scikit-learn |
 | Static Plots | Matplotlib, Seaborn |
 | Interactive Plots | Plotly |
 | Dashboard | Streamlit |
+
+---
+
+## 📂 Methodology
+
+1. **Data Generation** — Synthetic dataset with realistic correlations between attendance, study hours, parental education, test preparation and final scores. Controlled ~1% null injection for data-cleaning demonstration.
+
+2. **Data Cleaning** — Median imputation for missing numeric values to preserve central tendency while being robust to outliers.
+
+3. **Exploratory Data Analysis** — Distribution analysis, scatter plots with OLS regression, grouped bar charts, and pie charts to identify patterns and relationships.
+
+4. **Statistical Testing** — Pearson correlation confirms statistically significant positive relationship between attendance and academic performance (r ≈ 0.50, p < 0.001).
+
+5. **Interactive Dashboard** — Real-time data exploration with multi-filter support, interactive Plotly charts, and a linear regression-based grade predictor.
+
+---
+
+## 🤝 Contributing
+
+This project was developed as part of the Cognevance internship program. Contributions, suggestions, and feedback are welcome.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/improvement`)
+3. Commit your changes (`git commit -m 'Add new feature'`)
+4. Push to the branch (`git push origin feature/improvement`)
+5. Open a Pull Request
 
 ---
 
@@ -142,4 +183,4 @@ This project is provided for educational and demonstration purposes.
 
 ---
 
-*Built with ❤️ by Cognevance Analytics*
+*Built with ❤️ by Chandu Sri LV — Cognevance Analytics Internship*
