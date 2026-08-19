@@ -1,0 +1,501 @@
+student_id,gender,parental_education,test_preparation,attendance_percentage,study_hours_per_week,final_score
+STU0001,male,associate's degree,none,43.2,6.9,46.0
+STU0002,female,bachelor's degree,none,58.5,12.6,63.7
+STU0003,female,some college,none,53.3,9.1,53.6
+STU0004,male,high school,none,48.0,9.4,49.6
+STU0005,male,high school,completed,60.7,15.0,63.7
+STU0006,female,associate's degree,none,90.9,5.3,58.2
+STU0007,male,bachelor's degree,none,74.5,17.2,75.1
+STU0008,female,high school,completed,90.5,5.0,61.6
+STU0009,male,some high school,none,79.9,8.7,58.7
+STU0010,male,associate's degree,none,84.4,21.6,78.3
+STU0011,female,high school,completed,64.2,17.6,66.2
+STU0012,female,bachelor's degree,none,81.3,12.5,72.4
+STU0013,female,some college,none,83.7,7.3,62.7
+STU0014,female,high school,none,68.1,9.4,59.4
+STU0015,female,master's degree,completed,81.7,12.4,87.2
+STU0016,female,high school,none,81.8,12.2,66.4
+STU0017,female,high school,none,68.4,11.5,61.7
+STU0018,male,high school,none,61.5,11.8,53.4
+STU0019,female,high school,none,60.8,10.9,51.2
+STU0020,male,some high school,completed,76.0,4.8,63.7
+STU0021,female,some high school,none,78.9,9.4,55.2
+STU0022,male,high school,none,65.5,16.6,60.6
+STU0023,male,some high school,none,75.3,5.2,52.4
+STU0024,female,associate's degree,completed,81.8,11.1,72.5
+STU0025,female,associate's degree,none,82.4,7.9,60.7
+STU0026,female,some college,completed,93.6,12.6,75.6
+STU0027,male,some college,completed,90.3,10.1,77.6
+STU0028,female,some college,none,63.0,19.4,66.1
+STU0029,female,bachelor's degree,completed,95.2,14.5,78.2
+STU0030,male,bachelor's degree,completed,68.6,5.4,67.3
+STU0031,male,some high school,none,87.5,15.4,71.0
+STU0032,male,high school,completed,75.8,8.1,60.8
+STU0033,male,high school,none,70.1,9.1,51.1
+STU0034,female,high school,completed,53.3,13.6,59.0
+STU0035,female,associate's degree,completed,72.9,9.5,67.8
+STU0036,male,some college,none,56.3,16.5,68.1
+STU0037,female,some high school,completed,86.6,8.1,60.9
+STU0038,female,some college,none,93.2,8.9,67.0
+STU0039,male,some college,completed,65.4,8.7,65.1
+STU0040,female,high school,completed,78.6,9.2,56.0
+STU0041,male,bachelor's degree,none,66.3,17.5,76.3
+STU0042,female,some high school,none,67.5,15.1,57.1
+STU0043,female,master's degree,none,84.3,20.5,85.5
+STU0044,male,some high school,none,74.5,23.3,75.1
+STU0045,male,bachelor's degree,none,95.9,6.8,74.1
+STU0046,female,master's degree,none,69.2,12.4,71.3
+STU0047,male,master's degree,none,87.0,12.0,58.3
+STU0048,female,bachelor's degree,none,76.2,8.1,61.3
+STU0049,female,bachelor's degree,completed,84.5,8.8,73.8
+STU0050,female,associate's degree,completed,69.6,6.7,62.6
+STU0051,female,bachelor's degree,completed,74.7,6.7,69.0
+STU0052,male,high school,none,73.6,11.3,64.5
+STU0053,male,some college,completed,65.0,5.9,61.3
+STU0054,male,some college,none,82.9,16.2,71.6
+STU0055,male,bachelor's degree,none,82.8,7.4,58.5
+STU0056,male,some college,none,82.1,26.0,82.2
+STU0057,female,some college,completed,93.4,9.7,75.1
+STU0058,male,associate's degree,none,92.4,12.4,68.8
+STU0059,female,high school,none,70.5,5.5,55.8
+STU0060,female,high school,completed,79.5,20.5,83.1
+STU0061,female,some college,none,67.5,17.6,69.3
+STU0062,female,some college,none,75.3,13.5,54.3
+STU0063,male,high school,completed,67.8,5.3,51.9
+STU0064,female,some college,none,94.4,13.1,80.3
+STU0065,male,some college,none,79.4,6.4,57.3
+STU0066,male,some college,completed,72.4,19.3,69.6
+STU0067,female,some college,completed,89.3,16.0,84.5
+STU0068,male,associate's degree,none,49.0,12.5,58.2
+STU0069,male,high school,completed,50.8,1.0,50.4
+STU0070,male,master's degree,none,84.6,7.1,69.2
+STU0071,female,master's degree,none,75.7,15.4,76.9
+STU0072,male,some college,none,78.0,18.1,74.4
+STU0073,male,some college,none,59.1,17.5,68.5
+STU0074,male,some college,completed,74.7,4.0,69.1
+STU0075,female,bachelor's degree,completed,99.0,13.5,87.8
+STU0076,male,associate's degree,none,84.9,17.1,69.9
+STU0077,male,bachelor's degree,none,77.0,3.7,61.2
+STU0078,male,some college,none,69.7,12.0,67.3
+STU0079,female,associate's degree,completed,70.3,13.4,76.4
+STU0080,female,high school,none,49.4,10.5,50.2
+STU0081,female,associate's degree,completed,78.1,2.7,66.3
+STU0082,male,high school,none,85.1,10.4,68.0
+STU0083,male,associate's degree,none,56.1,10.4,68.4
+STU0084,female,bachelor's degree,completed,67.1,11.3,67.0
+STU0085,female,high school,completed,61.1,9.2,57.4
+STU0086,female,associate's degree,none,63.4,9.8,58.7
+STU0087,male,some high school,completed,75.6,11.8,63.7
+STU0088,male,associate's degree,completed,50.0,14.2,62.0
+STU0089,female,some high school,none,82.4,10.5,50.4
+STU0090,female,master's degree,none,84.0,10.0,69.6
+STU0091,male,high school,none,72.0,12.5,63.6
+STU0092,female,master's degree,completed,45.2,2.4,51.7
+STU0093,female,bachelor's degree,none,63.0,14.4,75.1
+STU0094,male,associate's degree,none,89.8,12.0,71.9
+STU0095,female,bachelor's degree,none,41.7,12.2,62.4
+STU0096,male,bachelor's degree,completed,70.8,16.8,79.0
+STU0097,male,master's degree,none,60.8,2.2,57.3
+STU0098,female,high school,completed,84.7,2.1,60.3
+STU0099,female,associate's degree,none,66.9,13.4,70.9
+STU0100,male,some high school,completed,79.8,12.0,67.5
+STU0101,female,associate's degree,none,81.8,12.9,72.0
+STU0102,male,high school,none,97.0,9.7,69.1
+STU0103,female,associate's degree,completed,72.6,15.3,73.6
+STU0104,male,associate's degree,completed,79.5,16.7,80.4
+STU0105,female,some college,none,57.2,14.4,70.3
+STU0106,female,some college,none,89.3,10.7,67.0
+STU0107,female,bachelor's degree,completed,65.9,1.5,59.5
+STU0108,female,bachelor's degree,completed,68.3,15.8,80.9
+STU0109,male,some college,none,74.7,18.1,76.4
+STU0110,female,associate's degree,none,56.2,15.2,64.0
+STU0111,male,master's degree,completed,77.7,12.0,61.8
+STU0112,female,high school,completed,86.6,15.4,77.8
+STU0113,female,high school,completed,78.5,16.3,65.2
+STU0114,male,some high school,none,55.9,19.8,69.2
+STU0115,female,associate's degree,none,73.5,7.6,61.6
+STU0116,female,some college,completed,83.9,10.9,75.4
+STU0117,male,bachelor's degree,completed,52.5,15.7,66.6
+STU0118,male,associate's degree,completed,62.1,12.3,61.3
+STU0119,male,some college,none,85.5,6.4,62.7
+STU0120,male,bachelor's degree,none,78.2,14.1,66.5
+STU0121,male,bachelor's degree,completed,79.9,14.9,76.9
+STU0122,female,high school,none,97.3,12.4,71.3
+STU0123,female,some college,completed,80.6,13.1,84.0
+STU0124,male,some college,none,82.9,10.7,69.2
+STU0125,female,high school,completed,100.0,19.4,89.5
+STU0126,female,high school,completed,72.4,7.5,64.7
+STU0127,male,master's degree,none,65.4,9.1,69.7
+STU0128,female,some college,none,80.1,12.1,65.8
+STU0129,female,some college,completed,80.3,16.4,68.5
+STU0130,female,associate's degree,none,68.7,4.5,54.7
+STU0131,female,associate's degree,none,62.6,5.4,57.7
+STU0132,female,master's degree,completed,100.0,1.8,68.3
+STU0133,male,bachelor's degree,completed,78.9,12.2,74.5
+STU0134,female,some college,none,66.2,6.4,52.1
+STU0135,female,some college,none,86.0,10.1,72.2
+STU0136,male,master's degree,none,73.7,15.3,77.2
+STU0137,female,associate's degree,none,72.0,8.8,64.3
+STU0138,male,master's degree,none,81.7,13.2,76.9
+STU0139,male,high school,none,59.5,10.5,55.3
+STU0140,male,bachelor's degree,completed,79.2,15.4,80.0
+STU0141,female,associate's degree,none,98.0,14.4,72.8
+STU0142,male,high school,completed,80.6,8.5,56.7
+STU0143,male,associate's degree,none,70.5,11.2,64.7
+STU0144,male,associate's degree,none,68.9,17.2,72.1
+STU0145,female,some high school,completed,70.1,14.0,71.1
+STU0146,female,some college,completed,72.0,5.0,66.5
+STU0147,male,bachelor's degree,none,70.5,15.3,77.3
+STU0148,male,high school,none,86.0,6.6,56.0
+STU0149,female,some college,none,54.2,19.1,64.4
+STU0150,male,some college,none,85.3,17.1,76.3
+STU0151,female,some college,none,70.4,13.4,74.9
+STU0152,male,master's degree,none,79.5,12.8,79.1
+STU0153,female,bachelor's degree,none,61.5,11.0,67.1
+STU0154,male,high school,none,90.9,15.4,70.8
+STU0155,male,master's degree,completed,89.9,10.1,75.1
+STU0156,female,bachelor's degree,completed,86.5,13.2,82.2
+STU0157,male,high school,none,56.8,16.4,57.1
+STU0158,female,bachelor's degree,none,74.7,9.2,67.8
+STU0159,female,high school,none,79.9,8.9,60.2
+STU0160,female,master's degree,none,55.7,6.0,63.1
+STU0161,female,associate's degree,completed,74.7,6.7,63.7
+STU0162,female,associate's degree,completed,79.4,2.9,52.5
+STU0163,male,some high school,completed,81.7,15.6,74.4
+STU0164,male,bachelor's degree,completed,77.1,21.0,82.5
+STU0165,male,some high school,completed,78.5,19.1,75.6
+STU0166,female,high school,completed,92.7,3.9,63.7
+STU0167,male,high school,none,89.7,15.6,71.1
+STU0168,male,bachelor's degree,none,40.6,19.1,68.3
+STU0169,male,high school,none,71.2,9.7,52.4
+STU0170,male,master's degree,none,73.0,12.5,68.5
+STU0171,male,associate's degree,none,54.0,2.0,50.0
+STU0172,male,some high school,completed,76.1,13.3,65.2
+STU0173,female,some high school,completed,90.0,6.7,58.1
+STU0174,female,some high school,none,62.0,13.0,60.0
+STU0175,female,associate's degree,none,79.0,4.2,63.2
+STU0176,male,bachelor's degree,none,64.0,14.7,67.9
+STU0177,female,high school,none,66.9,17.1,58.1
+STU0178,male,bachelor's degree,completed,92.7,8.1,78.0
+STU0179,female,some high school,none,68.5,6.3,44.9
+STU0180,female,bachelor's degree,completed,80.5,1.2,63.9
+STU0181,female,master's degree,none,52.5,10.7,57.6
+STU0182,male,bachelor's degree,none,97.3,9.1,68.3
+STU0183,male,associate's degree,none,82.2,4.2,58.1
+STU0184,female,bachelor's degree,completed,72.8,14.3,74.9
+STU0185,male,some high school,completed,81.9,9.8,62.8
+STU0186,male,high school,none,58.1,6.6,52.6
+STU0187,male,high school,completed,89.2,9.2,67.5
+STU0188,male,some college,none,71.1,17.4,73.6
+STU0189,male,associate's degree,completed,72.6,15.0,75.5
+STU0190,male,associate's degree,none,69.1,11.3,61.0
+STU0191,female,bachelor's degree,none,68.0,15.1,66.5
+STU0192,female,high school,completed,83.3,6.2,57.0
+STU0193,female,associate's degree,none,78.1,12.2,69.1
+STU0194,male,high school,none,82.8,12.7,64.9
+STU0195,female,high school,none,74.9,9.7,50.3
+STU0196,male,associate's degree,none,81.2,14.2,69.3
+STU0197,male,master's degree,completed,70.0,8.1,65.6
+STU0198,male,associate's degree,completed,100.0,14.5,89.8
+STU0199,male,some high school,completed,56.2,14.8,55.6
+STU0200,female,associate's degree,none,90.1,1.0,53.0
+STU0201,male,some high school,none,91.4,18.0,78.0
+STU0202,female,bachelor's degree,none,64.8,1.0,57.3
+STU0203,male,associate's degree,none,100.0,8.9,68.7
+STU0204,female,high school,none,86.9,17.1,70.5
+STU0205,male,some high school,completed,86.7,10.4,70.3
+STU0206,male,high school,completed,75.3,4.7,49.7
+STU0207,female,master's degree,completed,72.4,6.5,60.7
+STU0208,female,some college,none,72.5,17.1,68.8
+STU0209,male,bachelor's degree,none,79.7,2.4,65.0
+STU0210,female,associate's degree,none,91.8,17.6,77.6
+STU0211,male,associate's degree,none,77.2,11.7,67.5
+STU0212,female,high school,none,64.1,6.0,56.2
+STU0213,female,master's degree,none,84.9,9.1,79.0
+STU0214,male,some college,none,86.1,6.9,60.1
+STU0215,female,associate's degree,completed,82.9,16.3,79.5
+STU0216,male,associate's degree,none,83.9,15.7,81.5
+STU0217,male,associate's degree,completed,71.7,3.4,54.1
+STU0218,male,master's degree,none,63.9,10.0,68.4
+STU0219,male,high school,none,64.6,7.7,49.8
+STU0220,female,some college,none,55.4,18.5,66.0
+STU0221,male,some college,none,77.8,5.2,56.6
+STU0222,male,some college,none,74.0,20.0,70.1
+STU0223,female,high school,none,69.7,11.8,56.7
+STU0224,male,high school,completed,39.5,6.2,49.4
+STU0225,female,high school,none,60.0,8.6,57.3
+STU0226,male,some college,completed,88.5,8.0,69.0
+STU0227,female,some college,none,67.0,12.0,54.5
+STU0228,female,associate's degree,none,79.3,12.5,71.0
+STU0229,female,associate's degree,none,58.3,5.9,49.6
+STU0230,male,some college,none,92.3,1.1,60.6
+STU0231,male,some college,completed,73.3,10.1,70.0
+STU0232,female,high school,completed,78.5,3.0,68.5
+STU0233,male,associate's degree,completed,100.0,8.2,74.4
+STU0234,female,some college,none,93.2,7.5,63.7
+STU0235,male,some high school,none,71.3,7.6,57.2
+STU0236,female,some college,completed,67.9,22.0,82.4
+STU0237,female,some college,none,71.1,12.3,61.5
+STU0238,male,high school,none,74.7,13.2,64.7
+STU0239,male,associate's degree,none,73.7,3.1,57.7
+STU0240,female,associate's degree,completed,70.3,8.7,62.8
+STU0241,male,associate's degree,completed,92.6,13.1,77.5
+STU0242,female,associate's degree,completed,73.6,6.9,65.4
+STU0243,male,associate's degree,completed,100.0,16.5,89.8
+STU0244,female,some college,none,76.1,6.0,55.4
+STU0245,female,bachelor's degree,completed,96.4,10.6,72.1
+STU0246,male,some college,none,79.3,9.1,55.0
+STU0247,female,some college,completed,86.6,12.8,69.6
+STU0248,male,associate's degree,none,66.3,8.8,54.5
+STU0249,female,some college,completed,64.8,10.6,63.8
+STU0250,male,some college,none,80.5,10.8,60.4
+STU0251,male,associate's degree,none,86.9,8.3,63.6
+STU0252,male,bachelor's degree,none,75.5,14.4,68.6
+STU0253,male,master's degree,none,59.6,13.2,64.9
+STU0254,male,some college,none,58.7,11.6,63.7
+STU0255,female,some college,completed,57.9,9.8,63.7
+STU0256,male,bachelor's degree,none,53.8,16.0,66.1
+STU0257,female,some college,completed,76.3,10.8,66.9
+STU0258,male,bachelor's degree,none,88.5,10.5,69.8
+STU0259,male,some college,completed,74.8,12.5,71.5
+STU0260,female,high school,none,47.9,20.5,65.7
+STU0261,female,some high school,completed,72.7,5.3,53.2
+STU0262,male,bachelor's degree,none,73.0,15.8,72.7
+STU0263,male,some high school,none,100.0,2.5,49.9
+STU0264,female,high school,completed,74.7,13.1,63.7
+STU0265,female,some college,none,70.3,19.9,75.5
+STU0266,female,high school,none,95.5,14.4,71.6
+STU0267,male,some college,completed,80.4,12.9,79.8
+STU0268,male,associate's degree,completed,81.8,9.2,67.1
+STU0269,female,some high school,none,76.4,12.2,62.2
+STU0270,female,bachelor's degree,none,79.0,10.7,66.5
+STU0271,male,bachelor's degree,completed,84.3,8.1,71.8
+STU0272,male,some college,completed,65.3,10.6,64.1
+STU0273,male,high school,completed,85.5,13.0,73.0
+STU0274,female,associate's degree,none,58.5,8.2,59.7
+STU0275,male,high school,completed,78.9,8.0,69.7
+STU0276,male,some college,none,77.1,5.2,57.2
+STU0277,male,master's degree,completed,67.6,14.0,78.7
+STU0278,female,master's degree,none,74.7,12.0,71.0
+STU0279,male,bachelor's degree,completed,67.5,13.2,75.5
+STU0280,male,some college,none,62.1,16.8,62.9
+STU0281,male,associate's degree,none,70.8,12.4,70.1
+STU0282,male,associate's degree,completed,61.8,14.0,78.2
+STU0283,female,some college,none,78.9,13.5,67.3
+STU0284,male,associate's degree,completed,61.2,11.5,57.5
+STU0285,male,some high school,none,83.5,9.3,58.3
+STU0286,female,high school,completed,60.8,23.1,80.9
+STU0287,male,some college,none,68.2,9.7,61.8
+STU0288,female,high school,none,67.5,8.7,57.0
+STU0289,female,high school,none,90.9,14.2,74.9
+STU0290,male,bachelor's degree,none,79.0,13.3,66.5
+STU0291,female,master's degree,none,72.5,5.0,66.2
+STU0292,male,associate's degree,completed,81.0,17.6,84.2
+STU0293,female,bachelor's degree,completed,49.7,11.5,70.3
+STU0294,male,master's degree,completed,74.5,6.4,70.2
+STU0295,female,high school,none,99.0,17.9,81.8
+STU0296,female,some college,none,76.6,15.1,67.7
+STU0297,female,some college,none,75.8,5.7,54.9
+STU0298,male,some high school,completed,81.6,20.9,85.4
+STU0299,male,bachelor's degree,completed,85.7,15.3,82.2
+STU0300,male,some college,none,51.0,11.9,59.4
+STU0301,male,some college,completed,54.8,20.0,72.6
+STU0302,female,high school,none,77.5,12.8,62.1
+STU0303,male,high school,none,66.4,11.9,59.5
+STU0304,female,master's degree,none,90.7,8.7,77.9
+STU0305,female,some high school,none,71.2,14.9,65.0
+STU0306,male,high school,completed,51.8,14.4,55.5
+STU0307,male,high school,completed,59.8,12.1,61.6
+STU0308,female,some college,none,42.0,8.1,55.5
+STU0309,male,associate's degree,none,72.2,12.6,65.6
+STU0310,male,some college,completed,72.7,11.7,61.2
+STU0311,female,some high school,completed,69.9,5.3,63.4
+STU0312,female,high school,completed,87.9,4.6,66.1
+STU0313,male,bachelor's degree,none,89.4,14.8,76.8
+STU0314,male,associate's degree,completed,73.0,1.0,56.2
+STU0315,male,associate's degree,none,49.4,13.0,63.2
+STU0316,female,associate's degree,completed,82.4,9.6,69.2
+STU0317,female,bachelor's degree,none,81.7,18.5,83.4
+STU0318,female,some high school,completed,78.7,9.5,66.2
+STU0319,female,some college,none,86.8,15.3,73.7
+STU0320,female,some college,none,61.0,10.0,58.0
+STU0321,male,some college,completed,99.1,12.6,78.1
+STU0322,male,bachelor's degree,completed,63.5,15.7,78.2
+STU0323,female,some college,none,84.0,9.7,61.6
+STU0324,female,bachelor's degree,completed,54.8,17.0,66.1
+STU0325,female,bachelor's degree,completed,63.8,7.0,66.2
+STU0326,male,some college,none,93.2,13.5,75.3
+STU0327,male,master's degree,none,71.9,16.6,77.0
+STU0328,male,associate's degree,none,85.1,15.3,75.8
+STU0329,male,bachelor's degree,completed,77.8,12.0,84.9
+STU0330,female,some college,none,73.7,8.2,62.8
+STU0331,female,some college,none,91.4,5.1,61.9
+STU0332,male,some college,completed,72.2,7.0,60.7
+STU0333,male,high school,completed,53.6,15.3,62.9
+STU0334,female,some college,completed,65.4,14.5,77.3
+STU0335,male,master's degree,completed,81.6,12.5,71.6
+STU0336,female,associate's degree,completed,79.7,6.4,68.6
+STU0337,female,high school,completed,56.2,15.8,59.0
+STU0338,male,some college,completed,66.3,5.9,58.8
+STU0339,male,high school,none,68.0,17.8,65.4
+STU0340,female,some high school,none,70.6,26.3,67.9
+STU0341,female,master's degree,none,58.5,13.8,68.6
+STU0342,male,some college,completed,67.5,14.9,69.0
+STU0343,female,some college,none,66.3,9.5,50.2
+STU0344,female,associate's degree,none,84.3,2.9,62.4
+STU0345,female,some high school,none,84.7,9.0,66.2
+STU0346,male,high school,none,73.3,6.5,61.4
+STU0347,female,associate's degree,none,70.3,4.8,57.8
+STU0348,female,associate's degree,completed,76.7,20.6,82.8
+STU0349,male,master's degree,completed,65.2,13.4,79.2
+STU0350,male,associate's degree,none,61.2,13.9,70.8
+STU0351,female,some college,none,63.7,10.5,63.4
+STU0352,male,bachelor's degree,none,67.4,11.1,61.2
+STU0353,male,master's degree,completed,61.0,16.8,77.4
+STU0354,male,associate's degree,completed,76.9,11.8,73.9
+STU0355,female,master's degree,none,83.8,14.7,69.7
+STU0356,female,bachelor's degree,completed,56.0,11.0,67.7
+STU0357,male,bachelor's degree,none,75.3,12.0,75.8
+STU0358,female,high school,none,72.4,5.0,55.8
+STU0359,male,associate's degree,completed,79.1,2.1,67.1
+STU0360,female,some college,none,74.8,10.7,63.8
+STU0361,female,associate's degree,none,57.6,12.3,60.6
+STU0362,female,associate's degree,none,59.9,5.6,55.2
+STU0363,male,master's degree,completed,75.4,11.8,72.3
+STU0364,female,master's degree,completed,87.3,12.3,76.4
+STU0365,male,high school,completed,48.4,1.2,50.5
+STU0366,female,associate's degree,none,79.1,7.4,68.1
+STU0367,male,associate's degree,none,89.3,14.0,70.1
+STU0368,male,some college,completed,73.2,13.9,75.2
+STU0369,male,high school,none,81.6,6.2,57.7
+STU0370,female,some high school,completed,66.6,12.8,65.0
+STU0371,male,bachelor's degree,completed,73.6,17.1,81.1
+STU0372,female,some college,none,55.5,15.9,66.5
+STU0373,male,master's degree,completed,46.9,11.5,65.6
+STU0374,male,some college,none,86.3,9.7,71.4
+STU0375,female,master's degree,none,63.2,8.9,64.0
+STU0376,male,some college,none,69.5,14.3,68.0
+STU0377,female,bachelor's degree,none,58.4,13.0,60.7
+STU0378,female,some high school,completed,58.1,15.1,72.1
+STU0379,male,associate's degree,completed,72.9,12.7,73.6
+STU0380,male,bachelor's degree,completed,66.2,16.1,78.4
+STU0381,male,master's degree,completed,79.5,12.5,66.5
+STU0382,female,bachelor's degree,none,80.4,15.9,72.0
+STU0383,female,some high school,none,78.9,16.4,72.2
+STU0384,male,some college,completed,77.9,8.0,67.0
+STU0385,male,some high school,completed,93.9,3.0,53.8
+STU0386,male,high school,none,62.2,19.7,71.6
+STU0387,male,associate's degree,none,74.3,13.3,65.8
+STU0388,female,associate's degree,none,88.6,3.4,66.8
+STU0389,female,bachelor's degree,none,90.2,8.4,69.3
+STU0390,male,bachelor's degree,completed,57.9,15.9,73.1
+STU0391,female,associate's degree,none,71.3,10.6,68.4
+STU0392,male,bachelor's degree,completed,91.3,9.4,72.7
+STU0393,male,some high school,completed,81.1,19.0,72.2
+STU0394,female,high school,completed,74.7,6.8,61.4
+STU0395,female,associate's degree,none,72.4,8.0,64.3
+STU0396,female,bachelor's degree,none,70.4,13.1,63.0
+STU0397,male,some high school,completed,78.5,14.0,62.5
+STU0398,male,some college,completed,72.0,14.5,74.9
+STU0399,male,associate's degree,none,74.5,16.6,69.5
+STU0400,male,some high school,completed,75.9,13.0,65.6
+STU0401,female,some college,none,66.9,14.4,57.3
+STU0402,female,bachelor's degree,completed,81.4,10.7,71.6
+STU0403,male,associate's degree,none,100.0,12.3,75.7
+STU0404,female,high school,none,53.7,12.5,59.6
+STU0405,male,bachelor's degree,none,78.9,13.1,68.2
+STU0406,female,some college,none,65.9,15.9,72.7
+STU0407,male,bachelor's degree,none,81.9,14.8,71.7
+STU0408,male,high school,none,75.6,12.2,60.4
+STU0409,female,associate's degree,none,84.1,8.0,71.1
+STU0410,male,some college,completed,89.1,12.3,75.8
+STU0411,male,high school,none,77.3,11.9,61.1
+STU0412,male,bachelor's degree,completed,88.6,13.0,78.9
+STU0413,male,high school,completed,46.9,23.0,76.5
+STU0414,male,some high school,none,94.1,9.4,70.1
+STU0415,male,some college,none,79.5,14.1,65.5
+STU0416,female,associate's degree,completed,87.9,17.3,82.4
+STU0417,female,bachelor's degree,completed,60.4,12.5,69.5
+STU0418,male,master's degree,none,65.0,23.7,77.2
+STU0419,male,high school,completed,76.8,10.1,65.8
+STU0420,female,some college,none,74.8,13.6,66.5
+STU0421,female,high school,none,78.4,8.0,63.6
+STU0422,female,associate's degree,completed,88.0,10.2,78.9
+STU0423,female,master's degree,none,53.8,13.2,63.4
+STU0424,female,associate's degree,completed,86.7,16.2,80.0
+STU0425,male,associate's degree,none,75.1,13.6,71.3
+STU0426,male,some college,completed,72.6,18.3,74.0
+STU0427,female,master's degree,none,57.3,11.5,66.3
+STU0428,female,some college,none,81.0,10.3,64.4
+STU0429,male,high school,none,46.0,25.5,64.9
+STU0430,female,some college,none,82.8,14.0,65.9
+STU0431,male,some high school,completed,57.1,8.4,60.9
+STU0432,female,high school,none,75.6,8.5,58.1
+STU0433,female,some high school,none,73.6,7.3,61.1
+STU0434,male,some college,none,89.0,16.7,73.1
+STU0435,male,associate's degree,none,72.9,10.2,64.9
+STU0436,male,some college,completed,66.7,12.6,77.1
+STU0437,female,some college,none,68.9,11.7,57.9
+STU0438,female,master's degree,completed,90.3,15.7,77.8
+STU0439,male,bachelor's degree,none,81.4,7.8,71.0
+STU0440,male,some college,completed,70.4,6.6,58.3
+STU0441,female,high school,none,72.2,13.1,62.9
+STU0442,male,bachelor's degree,none,56.2,15.0,63.3
+STU0443,male,high school,completed,79.7,13.7,72.3
+STU0444,male,some college,completed,53.9,8.0,53.6
+STU0445,female,master's degree,completed,84.0,15.4,82.2
+STU0446,female,some college,none,76.5,8.3,62.5
+STU0447,male,associate's degree,none,100.0,9.4,68.2
+STU0448,female,associate's degree,completed,61.8,7.3,58.6
+STU0449,female,associate's degree,none,73.8,18.5,72.6
+STU0450,male,high school,completed,96.6,15.2,73.3
+STU0451,female,high school,none,89.3,15.0,69.6
+STU0452,female,some college,none,66.6,18.2,69.7
+STU0453,male,high school,completed,77.7,26.1,83.9
+STU0454,male,bachelor's degree,completed,75.0,3.5,62.3
+STU0455,female,high school,none,78.4,8.3,59.3
+STU0456,female,associate's degree,none,66.6,8.9,57.4
+STU0457,male,bachelor's degree,completed,73.9,7.7,70.9
+STU0458,female,bachelor's degree,none,55.8,6.6,61.2
+STU0459,female,some college,none,76.6,10.5,61.6
+STU0460,male,some college,none,80.4,5.9,61.2
+STU0461,female,master's degree,completed,72.3,13.7,75.7
+STU0462,male,associate's degree,completed,55.6,12.3,66.6
+STU0463,female,bachelor's degree,none,86.9,14.4,82.0
+STU0464,male,master's degree,none,79.4,14.5,77.3
+STU0465,male,bachelor's degree,none,66.3,15.0,62.1
+STU0466,female,high school,none,71.6,10.1,61.0
+STU0467,male,associate's degree,none,57.0,22.6,78.0
+STU0468,female,high school,none,62.7,13.2,58.9
+STU0469,male,associate's degree,completed,68.5,2.7,62.2
+STU0470,female,master's degree,none,89.7,7.0,67.0
+STU0471,female,some college,none,67.3,3.3,45.6
+STU0472,female,some college,none,82.7,12.1,68.0
+STU0473,male,some high school,completed,68.5,11.4,55.6
+STU0474,male,master's degree,completed,78.0,9.7,72.9
+STU0475,female,high school,none,73.3,22.1,79.3
+STU0476,female,some high school,completed,85.5,14.7,65.0
+STU0477,female,high school,none,68.6,15.6,59.6
+STU0478,male,some high school,none,56.1,7.3,44.3
+STU0479,female,some college,completed,58.4,7.0,57.6
+STU0480,male,some college,none,68.6,12.2,61.2
+STU0481,male,some college,none,60.0,12.9,66.0
+STU0482,female,some high school,none,79.9,2.7,55.1
+STU0483,male,high school,none,69.4,11.1,61.6
+STU0484,female,some college,completed,100.0,12.1,79.1
+STU0485,male,some high school,none,54.1,10.9,53.6
+STU0486,male,associate's degree,none,77.4,7.9,59.2
+STU0487,male,high school,none,61.5,9.3,58.1
+STU0488,female,some college,none,69.1,11.1,57.1
+STU0489,female,some college,none,76.7,12.5,69.1
+STU0490,female,some college,none,47.1,15.0,63.3
+STU0491,female,some high school,completed,77.8,17.4,74.0
+STU0492,female,high school,none,97.8,10.5,68.2
+STU0493,female,bachelor's degree,none,69.6,9.7,65.6
+STU0494,female,some high school,none,78.1,14.2,52.9
+STU0495,male,some college,none,87.3,15.1,73.8
+STU0496,male,some college,none,73.0,9.8,60.9
+STU0497,male,some college,completed,68.0,16.0,71.7
+STU0498,male,some college,none,47.7,16.9,63.8
+STU0499,female,bachelor's degree,completed,82.7,18.5,83.8
+STU0500,male,bachelor's degree,completed,73.6,20.9,79.3
